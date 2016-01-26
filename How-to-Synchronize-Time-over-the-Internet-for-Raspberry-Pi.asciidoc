@@ -1,0 +1,8 @@
+1. Set the correct time zone by running:
+    sudo cp /usr/share/zoneinfo/US/Eastern /etc/localtime
+You can find all possible values for time zone in /usr/share/zoneinfo
+
+2. Restart the ntp server:
+    sudo /etc/init.d/ntp restart
+
+3. Run date in a terminal.
