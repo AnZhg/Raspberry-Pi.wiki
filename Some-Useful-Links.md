@@ -1,5 +1,6 @@
 How to compile OpenCV C source file in command line:
-$ gcc `pkg-config --cflags opencv` `pkg-config --libs opencv` _FILE_NAME_.c -o _OUTPUT_NAME_
+
+    $ gcc `pkg-config --cflags opencv` `pkg-config --libs opencv` FILE_NAME.c -o OUTPUT_NAME`
 
 How to install OpenCV 3 on Raspbian Jessie (by Adrian Rosebrock):
 http://www.pyimagesearch.com/2015/10/26/how-to-install-opencv-3-on-raspbian-jessie/
